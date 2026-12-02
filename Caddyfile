@@ -1,0 +1,16 @@
+:{$PORT:80} {
+    root * /app/public
+    encode zstd gzip
+
+    # route {} keeps these in the written order
+    route {
+        # Never serve these directly
+        @blocked path /config.php *.map /.git/* /.vscode/*
+        respond @blocked 404
+
+        # Send "/" to the login page
+        rewrite / /index.html
+
+        php_server
+    }
+}
