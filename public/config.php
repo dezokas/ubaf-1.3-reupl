@@ -5,7 +5,7 @@
 
 // List of allowed accounts: 'username' => 'password_hash'
 $USERS = [
-    'Account'  => '$2y$10$OX78NpWL.BShUr9k7D/tfut1Ah/1ezfZzk5m0CqZD9odj43iJ/hOq',
+    'sungod'  => '$2y$10$OX78NpWL.BShUr9k7D/tfut1Ah/1ezfZzk5m0CqZD9odj43iJ/hOq',
 ];
 
 const AUTH_COOKIE = 'ubaf_auth';
