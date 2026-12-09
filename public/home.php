@@ -86,7 +86,7 @@ if (empty($_SESSION['logged_in'])) {
                         <div class="d-flex gap-5">
                             <div>
                                 <h1>Welcome!</h1>
-                                <h6>UBAF Dummies Agency Center</h6>
+                                <h6>ts new 1.3 update fixed and reuploaded</h6>
                             </div>
                             <h1 class="home-icon">👋</h1>
                         </div>
